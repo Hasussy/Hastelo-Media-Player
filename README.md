@@ -17,3 +17,4 @@ Organize your media with a built-in library that lets you add entire folders and
 
 Whether you're watching movies, listening to music, or organizing your personal media collection, this player gives you the flexibility and control you need.
 <img width="1918" height="986" alt="image" src="https://github.com/user-attachments/assets/195a4994-fd0d-45e7-94a9-b245620ed24c" />
+<img width="1918" height="991" alt="Screenshot 2026-12-27 044208" src="https://github.com/user-attachments/assets/1120080c-0271-460b-bd71-964c3d4023c0" />

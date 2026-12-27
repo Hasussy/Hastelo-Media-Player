@@ -16,3 +16,4 @@ Organize your media with a built-in library that lets you add entire folders and
 - **Video & Music Playback:** More than just a video player, it's also a great music player for your everyday listening.
 
 Whether you're watching movies, listening to music, or organizing your personal media collection, this player gives you the flexibility and control you need.
+<img width="1918" height="986" alt="image" src="https://github.com/user-attachments/assets/195a4994-fd0d-45e7-94a9-b245620ed24c" />

@@ -12,6 +12,7 @@ Organize your media with a built-in library that lets you add entire folders and
 - **Fast Loading:** Quickly load and access your media without unnecessary waiting.
 - **Highly Customizable:** Personalize the player's themes, appearance, and overall experience.
 - **Audio Equalizer (EQ):** Fine-tune your audio to get the sound you want.
+- **Lyrics:** Downloads synced lyrics (LRC) via syncedlyrics, cached locally
 - **Playback Controls:** Adjust playback speed and pitch to your preference.
 - **Video Settings:** Customize gamma to fine-tune your viewing experience.
 - **Subtitle Customization:** Adjust subtitle delay to perfectly synchronize subtitles with dialogue, and customize subtitle colors to your liking.

@@ -1,3 +1,5 @@
+<img width="1024" height="1024" alt="hasussy_media_player_strong_glow" src="https://github.com/user-attachments/assets/d4ae97a1-ace6-4c2c-a9e2-dbb185a5ad65" />
+
 # A Fast & Customizable Media Player
 
 A lightweight, fast, and highly customizable media player designed for both video and music lovers.
